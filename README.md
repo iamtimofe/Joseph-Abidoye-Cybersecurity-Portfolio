@@ -7,7 +7,7 @@
 
 I'm a cybersecurity graduate with a **Diploma in Cyber Security from AltSchool Africa's School of Engineering (November 2026)**, following a year of intensive, hands-on training in networking, Linux systems, cloud security, and security operations.
 
-My learning approach is hands-on and lab-driven, with emphasis on understanding how networks function, how access is controlled, how threats are detected, and how security policies are enforced across on-prem, cloud, and OSINT/reconnaissance contexts.
+My learning approach is hands-on and lab-driven, with emphasis on understanding how networks function, how access is controlled, how threats are detected, and how security policies are enforced — across on-prem, cloud, and OSINT/reconnaissance contexts.
 
 Before cybersecurity, I worked in customer operations and reconciliation across fintech and enterprise support environments, which built the habits I bring to SOC work: staying calm under ticket pressure, communicating clearly, and digging until the data makes sense.
 
@@ -17,10 +17,10 @@ My goal is to work as a Tier 1 Security Operations Center (SOC) Analyst / Incide
 
 ## 🎓 Education
 
-**Diploma in Cyber Security** — AltSchool Africa, School of Engineering (Nov 2025 - Nov 2026)  
+**Diploma in Cyber Security** — AltSchool Africa, School of Engineering (Nov 2025 – Nov 2026)  
 Credential ID: `REF-HiBbN1o7Gj5QXfevEH` · [📄 View Certificate](Certificates/AltSchool-Africa-Diploma-Cyber-Security.pdf)
 
-**B.Sc. Computer Science** - Lagos State University
+**B.Sc. Computer Science** — Lagos State University
 
 ---
 
@@ -109,6 +109,35 @@ Key Components Implemented:
 
 ---
 
+### 🚨 Ransomware Breach Response & NDPA Regulatory Reporting (GRC / Incident Response)
+
+*AltSchool Africa Semester 4 Capstone.* A fictional Nigerian assurance company, ShieldCover, suffers a VPN compromise and ransomware attack that exposes 500,000 customer records (NINs, bank details, ID documents). I wrote the full post-breach response.
+
+Key Components Implemented:
+- Five-step breach reporting process under the Nigeria Data Protection Act, including 72-hour NDPC notification
+- Executive policy on extortion payments covering legal risk (Terrorism Act 2022, Money Laundering Act 2022, OFAC sanctions), Board oversight, and forensic preservation
+- CEO's 30-60-90 day remediation roadmap with measurable success criteria
+- Public customer advisory notice written for a non-technical audience
+
+📂 View Project:
+➡️ [ShieldCover Breach Response & NDPA Reporting](GRC/ShieldCover-Incident-Response-NDPA/README.md)
+
+---
+
+### ☁️ NDPR Compliance, ISO 27001 & AWS Shared Responsibility (GRC / Cloud Compliance)
+
+*AltSchool Africa Semester 4 Capstone.* A fictional Nigerian fintech, T-Secure Pay, is moving its payment processing system to a hybrid AWS cloud. I mapped security controls to regulatory requirements and split cloud security duties between AWS and the company.
+
+Key Components Implemented:
+- Mapped ISO 27001:2022 controls A.5.15 (Access Control) and A.8.24 (Cryptography) to NDPR data-security requirements
+- Applied the controls using AWS IAM (RBAC, MFA, access reviews), AWS KMS and TLS
+- Assigned five operational tasks to AWS or the customer under the AWS Shared Responsibility Model, with a justification for each
+
+📂 View Project:
+➡️ [T-Secure Pay NDPR, ISO 27001 & AWS](GRC/TSecurePay-NDPR-ISO27001-AWS/README.md)
+
+---
+
 ## 🧪 Hands-On Labs
 
 ### 🔑 Applied Cryptography & Secure Web Server Lab
@@ -167,6 +196,10 @@ Key Components Implemented:
 
 ### Governance, Risk & Compliance (GRC)
 - PCI DSS readiness planning
+- Nigeria Data Protection Act (NDPA) / NDPR compliance & breach notification
+- ISO 27001:2022 Annex A control mapping
+- AWS Shared Responsibility Model
+- Ransomware / extortion payment policy & Board oversight
 - Project charter development (scope, objectives, governance)
 - Stakeholder mapping & roles/responsibilities
 - Risk, constraint & assumption analysis
