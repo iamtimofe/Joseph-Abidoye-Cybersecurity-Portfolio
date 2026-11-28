@@ -1,15 +1,26 @@
 # 🔐 Joseph Abidoye – Cybersecurity Portfolio
-> Aspiring SOC Analyst | Blue Team Focus | Network Security, Cloud Security & Lab-Based Learning
+> SOC Analyst | Blue Team Focus | Diploma in Cyber Security (AltSchool Africa, 2026) | Threat Detection, Incident Response, Cloud Security & GRC
 
 ---
 
 ## 👨🏽‍💻 About Me
 
-I began my cybersecurity journey in November 2025 at AltSchool Africa, focusing on building strong foundations in networking, Linux systems, cloud security, and security operations.
+I'm a cybersecurity graduate with a **Diploma in Cyber Security from AltSchool Africa's School of Engineering (November 2026)**, following a year of intensive, hands-on training in networking, Linux systems, cloud security, and security operations.
 
-My learning approach is hands-on and lab-driven, with emphasis on understanding how networks function, how access is controlled, how threats are detected, and how security policies are enforced — across on-prem, cloud, and OSINT/reconnaissance contexts.
+My learning approach is hands-on and lab-driven, with emphasis on understanding how networks function, how access is controlled, how threats are detected, and how security policies are enforced across on-prem, cloud, and OSINT/reconnaissance contexts.
 
-My long-term goal is to become a Security Operations Center (SOC) Analyst specializing in threat detection, monitoring, and incident response.
+Before cybersecurity, I worked in customer operations and reconciliation across fintech and enterprise support environments, which built the habits I bring to SOC work: staying calm under ticket pressure, communicating clearly, and digging until the data makes sense.
+
+My goal is to work as a Tier 1 Security Operations Center (SOC) Analyst / Incident Responder, specializing in threat detection, monitoring, and incident response.
+
+---
+
+## 🎓 Education
+
+**Diploma in Cyber Security** - AltSchool Africa, School of Engineering (Nov 2025 - Nov 2026)  
+Credential ID: `REF-HiBbN1o7Gj5QXfevEH`
+
+**B.Sc. Computer Science** - Lagos State University
 
 ---
 
@@ -82,6 +93,22 @@ Key Components Implemented:
 
 ---
 
+### 📋 PCI DSS Readiness Project Charter (GRC)
+
+Acting as a Junior GRC Consultant, I drafted the project charter for a fictional organisation, EduServe Africa. The charter set up a six-month Cybersecurity Governance Improvement Project aimed at PCI DSS readiness, with the Head of Risk as executive sponsor and a limited budget.
+
+Key Components Implemented:
+- Project charter defining the business case, objectives, scope, and boundaries for PCI DSS readiness
+- Stakeholder and governance structure, including sponsor accountability and roles and responsibilities
+- Six-month phased timeline with milestones and deliverables
+- Risks, constraints, and assumptions, planned around a limited budget
+- Delivered in two formats: a 14-slide executive presentation deck and a full written charter document
+
+📂 View Project:
+➡️ [PCI DSS Readiness Project Charter](GRC/EduServe-PCI-DSS-Project-Charter/README.md)
+
+---
+
 ## 🧪 Hands-On Labs
 
 ### 🔑 Applied Cryptography & Secure Web Server Lab
@@ -138,6 +165,13 @@ Key Components Implemented:
 - TLS/SSL certificate generation
 - HTTP vs. HTTPS traffic analysis (Wireshark)
 
+### Governance, Risk & Compliance (GRC)
+- PCI DSS readiness planning
+- Project charter development (scope, objectives, governance)
+- Stakeholder mapping & roles/responsibilities
+- Risk, constraint & assumption analysis
+- Compliance-driven monitoring (File Integrity Monitoring for PCI DSS / ISO 27001)
+
 ### Systems
 - Linux (Kali & Ubuntu)
 - Basic Command-Line Operations
@@ -152,28 +186,31 @@ Key Components Implemented:
 
 ---
 
-## 📈 Current Learning Focus
-- Deepening SIEM detection engineering (Wazuh use cases)
-- Packet analysis fundamentals using Wireshark
-- Understanding ARP protocol behavior and ARP spoofing concepts
-- Building a broader security monitoring and incident response mindset
+## 📈 Current Focus
+- Preparing for **CompTIA Security+**
+- Deepening SIEM detection engineering (Splunk & Wazuh use cases)
+- Packet analysis and network traffic investigation with Wireshark
+- Building incident response playbooks and alert triage workflows
 
 ---
 
 ## 🎯 Career Objective
 
-Seeking opportunities in:
-- SOC Analyst (Entry-Level / Junior)
-- NOC (Network Operations Center)
+Actively seeking opportunities as:
+- SOC Analyst (Tier 1 / Junior)
+- Incident Responder (Entry-Level)
 - Cloud Security Analyst (Entry-Level)
-- IT Support / Entry-Level Network Security
+- GRC Analyst (Entry-Level)
+- NOC Analyst / Entry-Level Network Security
 
-Open to remote and on-site opportunities.
+Open to remote and on-site opportunities, including remote roles with international MSSPs and MDR providers.
+
+🔗 Portfolio: [josephabidoyecybersecurity.site](https://josephabidoyecybersecurity.site)
 
 ---
 
 ## 🌍 Location
-Nigeria
+Lagos, Nigeria
 
 ---
 
