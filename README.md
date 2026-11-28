@@ -93,6 +93,8 @@ Key Components Implemented:
 
 ---
 
+> 📁 All GRC work in one place: [GRC Projects index](GRC/README.md)
+
 ### 📋 PCI DSS Readiness Project Charter (GRC)
 
 Acting as a Junior GRC Consultant, I drafted the project charter for a fictional organisation, EduServe Africa. The charter set up a six-month Cybersecurity Governance Improvement Project aimed at PCI DSS readiness, with the Head of Risk as executive sponsor and a limited budget.
@@ -111,7 +113,7 @@ Key Components Implemented:
 
 ### 🚨 Ransomware Breach Response & NDPA Regulatory Reporting (GRC / Incident Response)
 
-*AltSchool Africa Semester 4 Capstone.* A fictional Nigerian assurance company, ShieldCover, suffers a VPN compromise and ransomware attack that exposes 500,000 customer records (NINs, bank details, ID documents). I wrote the full post-breach response.
+*AltSchool Africa Semester 4 Capstone.* A fictional Nigerian digital insurance provider, ShieldCover, suffers an unpatched-VPN compromise and ransomware attack that exposes 500,000 customer records (NINs, bank details, ID documents). I wrote the full post-breach response.
 
 Key Components Implemented:
 - Five-step breach reporting process under the Nigeria Data Protection Act, including 72-hour NDPC notification
