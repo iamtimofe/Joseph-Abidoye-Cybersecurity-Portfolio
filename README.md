@@ -17,10 +17,10 @@ My goal is to work as a Tier 1 Security Operations Center (SOC) Analyst / Incide
 
 ## 🎓 Education
 
-**Diploma in Cyber Security** — AltSchool Africa, School of Engineering (Nov 2025 – Nov 2026)  
+**Diploma in Cyber Security** — AltSchool Africa, School of Engineering (Nov 2025 - Nov 2026)  
 Credential ID: `REF-HiBbN1o7Gj5QXfevEH` · [📄 View Certificate](Certificates/AltSchool-Africa-Diploma-Cyber-Security.pdf)
 
-**B.Sc. Computer Science** — Lagos State University
+**B.Sc. Computer Science** - Lagos State University
 
 ---
 
