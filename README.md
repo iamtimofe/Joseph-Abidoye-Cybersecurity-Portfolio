@@ -7,7 +7,7 @@
 
 I'm a cybersecurity graduate with a **Diploma in Cyber Security from AltSchool Africa's School of Engineering (November 2026)**, following a year of intensive, hands-on training in networking, Linux systems, cloud security, and security operations.
 
-My learning approach is hands-on and lab-driven, with emphasis on understanding how networks function, how access is controlled, how threats are detected, and how security policies are enforced — across on-prem, cloud, and OSINT/reconnaissance contexts.
+My learning approach is hands-on and lab-driven, with emphasis on understanding how networks function, how access is controlled, how threats are detected, and how security policies are enforced across on-prem, cloud, and OSINT/reconnaissance contexts.
 
 Before cybersecurity, I worked in customer operations and reconciliation across fintech and enterprise support environments, which built the habits I bring to SOC work: staying calm under ticket pressure, communicating clearly, and digging until the data makes sense.
 
